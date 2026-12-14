@@ -1,10 +1,10 @@
 # Códigos Arduino
 
-Colección de sketches de Arduino y ESP32 desarrollados por **Miguel Angel Vargas Cobos** durante su formación universitaria: electrónica básica, instrumentación, robótica, control automático de procesos, comunicaciones y procesamiento digital de señales.
+Colección de sketches de Arduino y ESP32 desarrollados por **Miguel Angel Vargas Cobos** durante su formación en Ingeniería Electrónica: electrónica básica, instrumentación, robótica, control automático de procesos, comunicaciones y procesamiento digital de señales.
 
 Cada carpeta contiene un sketch listo para abrir con el IDE de Arduino (la carpeta y el archivo `.ino` tienen el mismo nombre). Cada categoría tiene un README que explica, sketch por sketch, qué hace, para qué sirve, cómo funciona, qué hardware usa y a qué pines se conecta.
 
-Total: **69 sketches** en 7 categorías.
+Total: **74 sketches** en 8 categorías.
 
 ## Índice
 
@@ -17,6 +17,7 @@ Total: **69 sketches** en 7 categorías.
 | [Control automático, plantas y adquisición de datos](05_Control_y_Plantas/README.md) | 20 | Código de laboratorio para identificar y controlar procesos reales: motor DC con MATLAB, plantas de temperatura y de nivel de dos tanques, control de potencia con TRIAC y adquisición de datos por puerto serie. |
 | [ESP32 y procesamiento digital de señales](06_ESP32_Procesamiento_Digital/README.md) | 4 | Generación y filtrado de señales en tiempo real con el ESP32: temporizador por hardware, ADC, DAC y ecuaciones de diferencia. |
 | [Iluminación LED (proyecto Reconexión)](07_Iluminacion_LED/README.md) | 3 | Firmware de la tira LED WS2812 del proyecto Reconexión (CDIO III). |
+| [Vehículos con radiocontrol (versiones modificadas)](08_Vehiculos_Radiocontrol/README.md) | 5 | Carros controlados con un radiocontrol FlySky mediante señal PWM (`pulseIn`) o protocolo iBus. |
 
 ## Estructura del repositorio
 
@@ -41,6 +42,9 @@ Codigos-Arduino/
 │   ├── README.md
 │   └── <Sketch>/<Sketch>.ino
 ├── 07_Iluminacion_LED/
+│   ├── README.md
+│   └── <Sketch>/<Sketch>.ino
+├── 08_Vehiculos_Radiocontrol/
 │   ├── README.md
 │   └── <Sketch>/<Sketch>.ino
 └── README.md
@@ -70,7 +74,9 @@ Codigos-Arduino/
 | MFRC522 | 2 |
 | RF24 | 2 |
 | Adafruit MPU6050 | 1 |
+| Adafruit Motor Shield library | 1 |
 | Adafruit Unified Sensor | 1 |
+| IBusBM | 1 |
 
 ## Notas
 
@@ -78,7 +84,7 @@ Codigos-Arduino/
 - Los valores de calibración (tiempos de giro, ganancias de controladores, ajustes de sensores) corresponden a los montajes físicos con los que se probaron y pueden requerir reajuste.
 - Algunos sketches son **trabajo en curso** o pruebas intermedias; su descripción lo indica.
 - Se sustituyeron por marcadores datos sensibles: la contraseña de la red WiFi en `Access_Point_ESP32` y los UID de las tarjetas RFID en `Peaje_RFID`. Debes escribir los tuyos antes de cargarlos.
-- Este repositorio incluye solo código propio. Los ejemplos y programas de terceros que se usaron como referencia durante los cursos no se publican aquí.
+- Los sketches propios están en las categorías 01 a 07. La categoría 08 contiene **versiones modificadas por mí** de ejemplos públicos de la comunidad, y así se indica en cada una. Los demás programas de terceros usados como referencia no se publican aquí.
 
 ## Proyectos relacionados
 
